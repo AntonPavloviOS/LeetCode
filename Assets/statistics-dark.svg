@@ -3,9 +3,9 @@
 text { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; }
 </style>
 <rect x="0.5" y="0.5" width="639" height="149" rx="12" fill="#0d1117" stroke="#30363d"/>
-<text x="80.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#e6edf3">63</text>
+<text x="80.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#e6edf3">64</text>
 <text x="80.0" y="84" text-anchor="middle" font-size="14" fill="#8b949e">Total</text>
-<text x="240.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#2cbb91">39</text>
+<text x="240.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#2cbb91">40</text>
 <text x="240.0" y="84" text-anchor="middle" font-size="14" fill="#8b949e">Easy</text>
 <text x="400.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#ffc01e">17</text>
 <text x="400.0" y="84" text-anchor="middle" font-size="14" fill="#8b949e">Medium</text>
@@ -18,8 +18,8 @@ text { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Aria
 </defs>
 <rect x="24" y="112" width="592" height="8" rx="4" fill="#21262d"/>
 <g clip-path="url(#progress)">
-<rect x="24.000" y="112" width="366.476" height="8" fill="#2cbb91"/>
-<rect x="390.476" y="112" width="159.746" height="8" fill="#ffc01e"/>
-<rect x="550.222" y="112" width="65.778" height="8" fill="#ef4743"/>
+<rect x="24.000" y="112" width="370.000" height="8" fill="#2cbb91"/>
+<rect x="394.000" y="112" width="157.250" height="8" fill="#ffc01e"/>
+<rect x="551.250" y="112" width="64.750" height="8" fill="#ef4743"/>
 </g>
 </svg>

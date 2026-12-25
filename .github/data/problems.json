@@ -179,6 +179,18 @@
       }
     ]
   },
+  "duplicate-emails": {
+    "difficulty": "Easy",
+    "questionFrontendId": "182",
+    "title": "Duplicate Emails",
+    "titleSlug": "duplicate-emails",
+    "topicTags": [
+      {
+        "name": "Database",
+        "slug": "database"
+      }
+    ]
+  },
   "excel-sheet-column-number": {
     "difficulty": "Easy",
     "questionFrontendId": "171",

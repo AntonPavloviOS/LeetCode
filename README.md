@@ -2,8 +2,8 @@
 
 My LeetCode solutions in Swift, focused on performance and memory efficiency.
 
-![Languages](https://img.shields.io/badge/Language-Swift-F05138?style=flat-square)
-![Solutions](https://img.shields.io/badge/Solutions-63-238636?style=flat-square)
+![Languages](https://img.shields.io/badge/Language-SQL%2C%20Swift-0969DA?style=flat-square)
+![Solutions](https://img.shields.io/badge/Solutions-64-238636?style=flat-square)
 [![LeetCode Sync](https://github.com/AntonPavloviOS/LeetCode/actions/workflows/leetcode-sync.yml/badge.svg)](https://github.com/AntonPavloviOS/LeetCode/actions/workflows/leetcode-sync.yml)
 
 ## Statistics
@@ -18,6 +18,7 @@ My LeetCode solutions in Swift, focused on performance and memory efficiency.
 
 | Language | Easy | Medium | Hard | Total |
 | --- | ---: | ---: | ---: | ---: |
+| SQL | [1](Catalog/SQL/Easy.md) | 0 | 0 | **1** |
 | Swift | [39](Catalog/Swift/Easy.md) | [17](Catalog/Swift/Medium.md) | [7](Catalog/Swift/Hard.md) | **63** |
 
 ## LeetCode Profile
