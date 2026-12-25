@@ -987,6 +987,26 @@
       }
     ]
   },
+  "rotate-image": {
+    "difficulty": "Medium",
+    "questionFrontendId": "48",
+    "title": "Rotate Image",
+    "titleSlug": "rotate-image",
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
   "rotate-list": {
     "difficulty": "Medium",
     "questionFrontendId": "61",

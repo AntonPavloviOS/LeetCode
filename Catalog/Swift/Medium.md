@@ -1,6 +1,6 @@
 # Swift - Medium
 
-**Solutions:** 18
+**Solutions:** 19
 
 [Back to overview](../../README.md)
 
@@ -15,6 +15,7 @@
 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Math, String, Simulation | [View code](../../Solutions/0043-multiply-strings/solution.swift) |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Array, Dynamic Programming, Greedy | [View code](../../Solutions/0045-jump-game-ii/solution.swift) |
 | 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Array, Backtracking, Sorting | [View code](../../Solutions/0047-permutations-ii/solution.swift) |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Array, Math, Matrix | [View code](../../Solutions/0048-rotate-image/solution.swift) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Math, Recursion | [View code](../../Solutions/0050-powx-n/solution.swift) |
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Linked List, Two Pointers | [View code](../../Solutions/0061-rotate-list/solution.swift) |
 | 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Array, Dynamic Programming, Matrix | [View code](../../Solutions/0063-unique-paths-ii/solution.swift) |
