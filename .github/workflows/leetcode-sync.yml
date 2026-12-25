@@ -1,3 +1,4 @@
+
 name: LeetCode Sync
 
 on:
@@ -14,6 +15,7 @@ concurrency:
 
 jobs:
   sync:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
 
     steps:
@@ -26,3 +28,34 @@ jobs:
           destination-folder: Solutions
           verbose: true
           commit-header: "[LeetCode]"
+
+      - name: Checkout latest repository state
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate solution catalogs
+        run: python3 .github/scripts/generate_catalog.py
+
+      - name: Generate README and statistics
+        run: python3 .github/scripts/generate_readme.py
+
+      - name: Commit generated updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add .github/data/problems.json Catalog/ Assets/ README.md
+
+          if git diff --cached --quiet; then
+            echo "No generated changes to commit."
+          else
+            git diff --cached --check
+            git commit -m "docs: update solution catalog and statistics"
+            git push origin HEAD:${{ github.event.repository.default_branch }}
+          fi
