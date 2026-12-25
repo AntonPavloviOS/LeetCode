@@ -1,6 +1,6 @@
 # Swift - Medium
 
-**Solutions:** 17
+**Solutions:** 18
 
 [Back to overview](../../README.md)
 
@@ -19,6 +19,7 @@
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Linked List, Two Pointers | [View code](../../Solutions/0061-rotate-list/solution.swift) |
 | 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Array, Dynamic Programming, Matrix | [View code](../../Solutions/0063-unique-paths-ii/solution.swift) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Array, Binary Search, Matrix | [View code](../../Solutions/0074-search-a-2d-matrix/solution.swift) |
+| 78 | [Subsets](https://leetcode.com/problems/subsets/) | Array, Backtracking, Bit Manipulation | [View code](../../Solutions/0078-subsets/solution.swift) |
 | 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Hash Table, Linked List, Design, Doubly-Linked List | [View code](../../Solutions/0146-lru-cache/solution.swift) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Array, Dynamic Programming | [View code](../../Solutions/0152-maximum-product-subarray/solution.swift) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Math, Brainteaser | [View code](../../Solutions/0319-bulb-switcher/solution.swift) |

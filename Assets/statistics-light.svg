@@ -3,11 +3,11 @@
 text { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; }
 </style>
 <rect x="0.5" y="0.5" width="639" height="149" rx="12" fill="#ffffff" stroke="#d0d7de"/>
-<text x="80.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#24292f">64</text>
+<text x="80.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#24292f">65</text>
 <text x="80.0" y="84" text-anchor="middle" font-size="14" fill="#57606a">Total</text>
 <text x="240.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#2cbb91">40</text>
 <text x="240.0" y="84" text-anchor="middle" font-size="14" fill="#57606a">Easy</text>
-<text x="400.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#ffc01e">17</text>
+<text x="400.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#ffc01e">18</text>
 <text x="400.0" y="84" text-anchor="middle" font-size="14" fill="#57606a">Medium</text>
 <text x="560.0" y="57" text-anchor="middle" font-size="32" font-weight="700" fill="#ef4743">7</text>
 <text x="560.0" y="84" text-anchor="middle" font-size="14" fill="#57606a">Hard</text>
@@ -18,8 +18,8 @@ text { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Aria
 </defs>
 <rect x="24" y="112" width="592" height="8" rx="4" fill="#eaeef2"/>
 <g clip-path="url(#progress)">
-<rect x="24.000" y="112" width="370.000" height="8" fill="#2cbb91"/>
-<rect x="394.000" y="112" width="157.250" height="8" fill="#ffc01e"/>
-<rect x="551.250" y="112" width="64.750" height="8" fill="#ef4743"/>
+<rect x="24.000" y="112" width="364.308" height="8" fill="#2cbb91"/>
+<rect x="388.308" y="112" width="163.938" height="8" fill="#ffc01e"/>
+<rect x="552.246" y="112" width="63.754" height="8" fill="#ef4743"/>
 </g>
 </svg>

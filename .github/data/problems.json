@@ -1095,6 +1095,26 @@
       }
     ]
   },
+  "subsets": {
+    "difficulty": "Medium",
+    "questionFrontendId": "78",
+    "title": "Subsets",
+    "titleSlug": "subsets",
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Backtracking",
+        "slug": "backtracking"
+      },
+      {
+        "name": "Bit Manipulation",
+        "slug": "bit-manipulation"
+      }
+    ]
+  },
   "summary-ranges": {
     "difficulty": "Easy",
     "questionFrontendId": "228",
