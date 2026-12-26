@@ -639,6 +639,22 @@
       }
     ]
   },
+  "min-stack": {
+    "difficulty": "Medium",
+    "questionFrontendId": "155",
+    "title": "Min Stack",
+    "titleSlug": "min-stack",
+    "topicTags": [
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      }
+    ]
+  },
   "minimum-deletions-for-at-most-k-distinct-characters": {
     "difficulty": "Easy",
     "questionFrontendId": "3545",
