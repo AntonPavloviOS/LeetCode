@@ -287,6 +287,22 @@
       }
     ]
   },
+  "house-robber": {
+    "difficulty": "Medium",
+    "questionFrontendId": "198",
+    "title": "House Robber",
+    "titleSlug": "house-robber",
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
   "implement-queue-using-stacks": {
     "difficulty": "Easy",
     "questionFrontendId": "232",
