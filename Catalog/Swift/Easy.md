@@ -1,6 +1,6 @@
 # Swift - Easy
 
-**Solutions:** 39
+**Solutions:** 40
 
 [Back to overview](../../README.md)
 
@@ -45,3 +45,4 @@
 | 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm | [View code](../../Solutions/0459-repeated-substring-pattern/solution.swift) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Array, Hash Table, Stack, Monotonic Stack | [View code](../../Solutions/0496-next-greater-element-i/solution.swift) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Hash Table, String, Greedy, Sorting, Counting | [View code](../../Solutions/3871-minimum-deletions-for-at-most-k-distinct-characters/solution.swift) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Array, Hash Table, Sorting, Simulation | [View code](../../Solutions/4212-toggle-light-bulbs/solution.swift) |

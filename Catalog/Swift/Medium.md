@@ -1,6 +1,6 @@
 # Swift - Medium
 
-**Solutions:** 19
+**Solutions:** 20
 
 [Back to overview](../../README.md)
 
@@ -24,4 +24,5 @@
 | 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Hash Table, Linked List, Design, Doubly-Linked List | [View code](../../Solutions/0146-lru-cache/solution.swift) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Array, Dynamic Programming | [View code](../../Solutions/0152-maximum-product-subarray/solution.swift) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Math, Brainteaser | [View code](../../Solutions/0319-bulb-switcher/solution.swift) |
+| 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Math, Bit Manipulation, Depth-First Search, Breadth-First Search | [View code](../../Solutions/0672-bulb-switcher-ii/solution.swift) |
 | 2125 | [Number of Laser Beams in a Bank](https://leetcode.com/problems/number-of-laser-beams-in-a-bank/) | Array, Math, String, Matrix | [View code](../../Solutions/2244-number-of-laser-beams-in-a-bank/solution.swift) |
