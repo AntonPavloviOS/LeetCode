@@ -247,6 +247,26 @@
       }
     ]
   },
+  "dungeon-game": {
+    "difficulty": "Hard",
+    "questionFrontendId": "174",
+    "title": "Dungeon Game",
+    "titleSlug": "dungeon-game",
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
   "duplicate-emails": {
     "difficulty": "Easy",
     "questionFrontendId": "182",
