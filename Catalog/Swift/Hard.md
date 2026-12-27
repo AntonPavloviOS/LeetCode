@@ -1,6 +1,6 @@
 # Swift - Hard
 
-**Solutions:** 9
+**Solutions:** 11
 
 [Back to overview](../../README.md)
 
@@ -13,5 +13,7 @@
 | 188 | [Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | Array, Dynamic Programming | [View code](../../Solutions/0188-best-time-to-buy-and-sell-stock-iv/solution.swift) |
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Array, String, Backtracking, Trie, Matrix | [View code](../../Solutions/0212-word-search-ii/solution.swift) |
 | 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | Array, Sliding Window, Sorting, Bucket Sort, Ordered Set | [View code](../../Solutions/0220-contains-duplicate-iii/solution.swift) |
+| 273 | [Integer to English Words](https://leetcode.com/problems/integer-to-english-words/) | Math, String, Recursion | [View code](../../Solutions/0273-integer-to-english-words/solution.swift) |
+| 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream | [View code](../../Solutions/0295-find-median-from-data-stream/solution.swift) |
 | 460 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hash Table, Linked List, Design, Doubly-Linked List | [View code](../../Solutions/0460-lfu-cache/solution.swift) |
 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hash Table, String, Dynamic Programming | [View code](../../Solutions/2340-total-appeal-of-a-string/solution.swift) |

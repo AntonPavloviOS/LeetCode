@@ -275,6 +275,34 @@
       }
     ]
   },
+  "find-median-from-data-stream": {
+    "difficulty": "Hard",
+    "questionFrontendId": "295",
+    "title": "Find Median from Data Stream",
+    "titleSlug": "find-median-from-data-stream",
+    "topicTags": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Data Stream",
+        "slug": "data-stream"
+      }
+    ]
+  },
   "find-the-index-of-the-first-occurrence-in-a-string": {
     "difficulty": "Easy",
     "questionFrontendId": "28",
@@ -364,6 +392,26 @@
       {
         "name": "Queue",
         "slug": "queue"
+      }
+    ]
+  },
+  "integer-to-english-words": {
+    "difficulty": "Hard",
+    "questionFrontendId": "273",
+    "title": "Integer to English Words",
+    "titleSlug": "integer-to-english-words",
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Recursion",
+        "slug": "recursion"
       }
     ]
   },
