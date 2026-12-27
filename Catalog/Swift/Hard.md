@@ -1,6 +1,6 @@
 # Swift - Hard
 
-**Solutions:** 7
+**Solutions:** 9
 
 [Back to overview](../../README.md)
 
@@ -10,6 +10,8 @@
 | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | String, Dynamic Programming, Recursion | [View code](../../Solutions/0010-regular-expression-matching/solution.swift) |
 | 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Array, Backtracking, Algorithm X | [View code](../../Solutions/0051-n-queens/solution.swift) |
 | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Array, Stack, Monotonic Stack, Range Minimum/Maximum Query | [View code](../../Solutions/0084-largest-rectangle-in-histogram/solution.swift) |
+| 188 | [Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | Array, Dynamic Programming | [View code](../../Solutions/0188-best-time-to-buy-and-sell-stock-iv/solution.swift) |
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Array, String, Backtracking, Trie, Matrix | [View code](../../Solutions/0212-word-search-ii/solution.swift) |
+| 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | Array, Sliding Window, Sorting, Bucket Sort, Ordered Set | [View code](../../Solutions/0220-contains-duplicate-iii/solution.swift) |
 | 460 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hash Table, Linked List, Design, Doubly-Linked List | [View code](../../Solutions/0460-lfu-cache/solution.swift) |
 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hash Table, String, Dynamic Programming | [View code](../../Solutions/2340-total-appeal-of-a-string/solution.swift) |

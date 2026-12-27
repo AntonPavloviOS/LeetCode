@@ -75,6 +75,22 @@
       }
     ]
   },
+  "best-time-to-buy-and-sell-stock-iv": {
+    "difficulty": "Hard",
+    "questionFrontendId": "188",
+    "title": "Best Time to Buy and Sell Stock IV",
+    "titleSlug": "best-time-to-buy-and-sell-stock-iv",
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      }
+    ]
+  },
   "binary-tree-inorder-traversal": {
     "difficulty": "Easy",
     "questionFrontendId": "94",
@@ -200,6 +216,34 @@
       {
         "name": "Sorting",
         "slug": "sorting"
+      }
+    ]
+  },
+  "contains-duplicate-iii": {
+    "difficulty": "Hard",
+    "questionFrontendId": "220",
+    "title": "Contains Duplicate III",
+    "titleSlug": "contains-duplicate-iii",
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Sliding Window",
+        "slug": "sliding-window"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      },
+      {
+        "name": "Bucket Sort",
+        "slug": "bucket-sort"
+      },
+      {
+        "name": "Ordered Set",
+        "slug": "ordered-set"
       }
     ]
   },
@@ -1268,6 +1312,26 @@
       {
         "name": "Dynamic Programming",
         "slug": "dynamic-programming"
+      }
+    ]
+  },
+  "traffic-signal-color": {
+    "difficulty": "Easy",
+    "questionFrontendId": "3894",
+    "title": "Traffic Signal Color",
+    "titleSlug": "traffic-signal-color",
+    "topicTags": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Simulation",
+        "slug": "simulation"
       }
     ]
   },

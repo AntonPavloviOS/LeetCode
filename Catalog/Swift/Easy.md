@@ -1,6 +1,6 @@
 # Swift - Easy
 
-**Solutions:** 40
+**Solutions:** 41
 
 [Back to overview](../../README.md)
 
@@ -46,3 +46,4 @@
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Array, Hash Table, Stack, Monotonic Stack | [View code](../../Solutions/0496-next-greater-element-i/solution.swift) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Hash Table, String, Greedy, Sorting, Counting | [View code](../../Solutions/3871-minimum-deletions-for-at-most-k-distinct-characters/solution.swift) |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Array, Hash Table, Sorting, Simulation | [View code](../../Solutions/4212-toggle-light-bulbs/solution.swift) |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Math, String, Simulation | [View code](../../Solutions/4275-traffic-signal-color/solution.swift) |
