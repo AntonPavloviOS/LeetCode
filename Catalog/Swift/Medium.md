@@ -1,6 +1,6 @@
 # Swift - Medium
 
-**Solutions:** 23
+**Solutions:** 24
 
 [Back to overview](../../README.md)
 
@@ -21,6 +21,7 @@
 | 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Array, Dynamic Programming, Matrix | [View code](../../Solutions/0063-unique-paths-ii/solution.swift) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Array, Binary Search, Matrix | [View code](../../Solutions/0074-search-a-2d-matrix/solution.swift) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Array, Backtracking, Bit Manipulation | [View code](../../Solutions/0078-subsets/solution.swift) |
+| 79 | [Word Search](https://leetcode.com/problems/word-search/) | Array, String, Backtracking, Depth-First Search, Matrix | [View code](../../Solutions/0079-word-search/solution.swift) |
 | 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Hash Table, Linked List, Design, Doubly-Linked List | [View code](../../Solutions/0146-lru-cache/solution.swift) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Array, Dynamic Programming | [View code](../../Solutions/0152-maximum-product-subarray/solution.swift) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Stack, Design | [View code](../../Solutions/0155-min-stack/solution.swift) |
