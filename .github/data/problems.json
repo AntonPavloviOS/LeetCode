@@ -795,6 +795,22 @@
       }
     ]
   },
+  "minimum-lights-to-illuminate-a-road": {
+    "difficulty": "Medium",
+    "questionFrontendId": "3964",
+    "title": "Minimum Lights to Illuminate a Road",
+    "titleSlug": "minimum-lights-to-illuminate-a-road",
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
   "multiply-strings": {
     "difficulty": "Medium",
     "questionFrontendId": "43",

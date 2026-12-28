@@ -1,6 +1,6 @@
 # Swift - Medium
 
-**Solutions:** 22
+**Solutions:** 23
 
 [Back to overview](../../README.md)
 
@@ -28,3 +28,4 @@
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Math, Brainteaser | [View code](../../Solutions/0319-bulb-switcher/solution.swift) |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Math, Bit Manipulation, Depth-First Search, Breadth-First Search | [View code](../../Solutions/0672-bulb-switcher-ii/solution.swift) |
 | 2125 | [Number of Laser Beams in a Bank](https://leetcode.com/problems/number-of-laser-beams-in-a-bank/) | Array, Math, String, Matrix | [View code](../../Solutions/2244-number-of-laser-beams-in-a-bank/solution.swift) |
+| 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Array, Prefix Sum | [View code](../../Solutions/4330-minimum-lights-to-illuminate-a-road/solution.swift) |
