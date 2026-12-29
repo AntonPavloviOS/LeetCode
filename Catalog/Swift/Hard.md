@@ -1,6 +1,6 @@
 # Swift - Hard
 
-**Solutions:** 12
+**Solutions:** 13
 
 [Back to overview](../../README.md)
 
@@ -18,3 +18,4 @@
 | 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream | [View code](../../Solutions/0295-find-median-from-data-stream/solution.swift) |
 | 460 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hash Table, Linked List, Design, Doubly-Linked List | [View code](../../Solutions/0460-lfu-cache/solution.swift) |
 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hash Table, String, Dynamic Programming | [View code](../../Solutions/2340-total-appeal-of-a-string/solution.swift) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Array, Dynamic Programming, Bit Manipulation, Graph Theory, Topological Sort, Bitmask | [View code](../../Solutions/3826-maximum-profit-from-valid-topological-order-in-dag/solution.swift) |
