@@ -471,6 +471,38 @@
       }
     ]
   },
+  "kth-largest-element-in-a-stream": {
+    "difficulty": "Easy",
+    "questionFrontendId": "703",
+    "title": "Kth Largest Element in a Stream",
+    "titleSlug": "kth-largest-element-in-a-stream",
+    "topicTags": [
+      {
+        "name": "Tree",
+        "slug": "tree"
+      },
+      {
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "name": "Binary Search Tree",
+        "slug": "binary-search-tree"
+      },
+      {
+        "name": "Heap (Priority Queue)",
+        "slug": "heap-priority-queue"
+      },
+      {
+        "name": "Binary Tree",
+        "slug": "binary-tree"
+      },
+      {
+        "name": "Data Stream",
+        "slug": "data-stream"
+      }
+    ]
+  },
   "largest-rectangle-in-histogram": {
     "difficulty": "Hard",
     "questionFrontendId": "84",
