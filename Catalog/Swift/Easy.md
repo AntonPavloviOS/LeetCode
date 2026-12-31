@@ -1,6 +1,6 @@
 # Swift - Easy
 
-**Solutions:** 42
+**Solutions:** 43
 
 [Back to overview](../../README.md)
 
@@ -45,6 +45,7 @@
 | 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm | [View code](../../Solutions/0459-repeated-substring-pattern/solution.swift) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Array, Hash Table, Stack, Monotonic Stack | [View code](../../Solutions/0496-next-greater-element-i/solution.swift) |
 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream | [View code](../../Solutions/0789-kth-largest-element-in-a-stream/solution.swift) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Graph Theory | [View code](../../Solutions/1916-find-center-of-star-graph/solution.swift) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Hash Table, String, Greedy, Sorting, Counting | [View code](../../Solutions/3871-minimum-deletions-for-at-most-k-distinct-characters/solution.swift) |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Array, Hash Table, Sorting, Simulation | [View code](../../Solutions/4212-toggle-light-bulbs/solution.swift) |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Math, String, Simulation | [View code](../../Solutions/4275-traffic-signal-color/solution.swift) |
