@@ -383,6 +383,22 @@
       }
     ]
   },
+  "first-missing-positive": {
+    "difficulty": "Hard",
+    "questionFrontendId": "41",
+    "title": "First Missing Positive",
+    "titleSlug": "first-missing-positive",
+    "topicTags": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      }
+    ]
+  },
   "happy-number": {
     "difficulty": "Easy",
     "questionFrontendId": "202",
