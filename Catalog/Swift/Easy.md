@@ -1,6 +1,6 @@
 # Swift - Easy
 
-**Solutions:** 43
+**Solutions:** 44
 
 [Back to overview](../../README.md)
 
@@ -42,6 +42,7 @@
 | 228 | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | Array | [View code](../../Solutions/0228-summary-ranges/solution.swift) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Stack, Design, Queue | [View code](../../Solutions/0232-implement-queue-using-stacks/solution.swift) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Math, Simulation, Number Theory | [View code](../../Solutions/0258-add-digits/solution.swift) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Binary Search, Interactive | [View code](../../Solutions/0278-first-bad-version/solution.swift) |
 | 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm | [View code](../../Solutions/0459-repeated-substring-pattern/solution.swift) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Array, Hash Table, Stack, Monotonic Stack | [View code](../../Solutions/0496-next-greater-element-i/solution.swift) |
 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream | [View code](../../Solutions/0789-kth-largest-element-in-a-stream/solution.swift) |

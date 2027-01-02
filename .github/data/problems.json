@@ -367,6 +367,22 @@
       }
     ]
   },
+  "first-bad-version": {
+    "difficulty": "Easy",
+    "questionFrontendId": "278",
+    "title": "First Bad Version",
+    "titleSlug": "first-bad-version",
+    "topicTags": [
+      {
+        "name": "Binary Search",
+        "slug": "binary-search"
+      },
+      {
+        "name": "Interactive",
+        "slug": "interactive"
+      }
+    ]
+  },
   "happy-number": {
     "difficulty": "Easy",
     "questionFrontendId": "202",
